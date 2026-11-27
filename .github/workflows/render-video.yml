@@ -20,7 +20,7 @@ jobs:
           node-version: "20"
 
       - name: Instal paket & Render video
-        timeout-minutes: 60
+        timeout-minutes: 130
         run: |
           PROJECT_DIR=$(dirname $(find . -name "package.json" -not -path "*/node_modules/*" | head -n 1))
           echo "Folder proyek ditemukan di: $PROJECT_DIR"
